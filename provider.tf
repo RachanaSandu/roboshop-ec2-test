@@ -7,11 +7,11 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "84s-remote-state" 
+    bucket       = "84s-remote-state"
     key          = "ec2-module-test"
     region       = "us-east-1"
     encrypt      = true
-    use_lockfile = true 
+    use_lockfile = true
   }
 }
 
